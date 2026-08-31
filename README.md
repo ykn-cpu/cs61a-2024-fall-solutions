@@ -29,7 +29,7 @@ UC Berkeley **2024 Fall CS61A: Structure and Interpretation of Computer Programs
 
 ## 资料来源与版权声明
 
-课程资料的镜像站来源为 [github.com/InsideEmpire/CS61A/Assignments](https://github.com/InsideEmpire/CS61A/Assignments)。
+课程资料的镜像站来源为 [github.com/InsideEmpire/CS61A-Assignments](https://github.com/InsideEmpire/CS61A-Assignments)。
 
 CS61A 课程及所有课程资料的版权归 UC Berkeley 及原作者所有，**不归本仓库作者所有**。
 
