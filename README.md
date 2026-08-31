@@ -2,8 +2,6 @@
 
 UC Berkeley **2024 Fall CS61A: Structure and Interpretation of Computer Programs** 课程作业的个人解答代码。
 
-> 建议仓库名：`cs61a-fall-2024-solutions`
-
 ## 内容结构
 
 本仓库包含：
@@ -16,7 +14,7 @@ UC Berkeley **2024 Fall CS61A: Structure and Interpretation of Computer Programs
 
 暂不包含：
 
-- 所有 Discussion（disc），后续可能会补上
+- 所有 Discussion（disc00-disc12），后续可能增补
 
 ## 各 Project 大致用时
 
